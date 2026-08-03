@@ -1,0 +1,12 @@
+{
+  "name": "aegis-telegram-24h",
+  "version": "1.0.0",
+  "description": "Bot Hacker Automatico 24 horas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
